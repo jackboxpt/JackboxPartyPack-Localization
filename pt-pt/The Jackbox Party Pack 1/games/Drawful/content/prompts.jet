@@ -1,0 +1,4029 @@
+{
+   "episodeid":1209,
+   "items":[
+      {
+         "id":17805,
+         "text":"inveja do carro"
+      },
+      {
+         "id":17804,
+         "text":"problema na construção"
+      },
+      {
+         "id":17803,
+         "text":"espantalho guarda-redes"
+      },
+      {
+         "id":17802,
+         "text":"minhoca surpresa"
+      },
+      {
+         "id":17801,
+         "text":"Este tapete mágico está sujo"
+      },
+      {
+         "id":17800,
+         "text":"farmácia"
+      },
+      {
+         "id":17786,
+         "text":"desenho horrível de um gato"
+      },
+      {
+         "id":17785,
+         "text":"Gansos"
+      },
+      {
+         "id":17784,
+         "text":"Cinco palavras"
+      },
+      {
+         "id":17783,
+         "text":"íman de frigorífico de cãozinho"
+      },
+      {
+         "id":17782,
+         "text":"Miúda ruiva"
+      },
+      {
+         "id":17781,
+         "text":"Olhos. Só olhos."
+      },
+      {
+         "id":17780,
+         "text":"Twitch"
+      },
+      {
+         "id":17779,
+         "text":"Torrada!!!!!"
+      },
+      {
+         "id":17778,
+         "text":"Briga de bofetadas"
+      },
+      {
+         "id":17777,
+         "text":"Escritório de advogados"
+      },
+      {
+         "id":17776,
+         "text":"sorrisinho"
+      },
+      {
+         "id":17775,
+         "text":"almofada de peido"
+      },
+      {
+         "id":17774,
+         "text":"Pontapé voador"
+      },
+      {
+         "id":17773,
+         "text":"Perdedores"
+      },
+      {
+         "id":17772,
+         "text":"Cuidado!! Um nerd!!!"
+      },
+      {
+         "id":17771,
+         "text":"Assalto ao banco"
+      },
+      {
+         "id":17770,
+         "text":"Cobra na máquina de lavar"
+      },
+      {
+         "id":17769,
+         "text":"Criança selvagem"
+      },
+      {
+         "id":17768,
+         "text":"Português como segunda língua"
+      },
+      {
+         "id":17767,
+         "text":"sem camisa na rua"
+      },
+      {
+         "id":17766,
+         "text":"sete minutos no paraíso"
+      },
+      {
+         "id":17765,
+         "text":"Verdade ou consequência"
+      },
+      {
+         "id":17764,
+         "text":"Loira da casa de banho"
+      },
+      {
+         "id":17763,
+         "text":"Marlboro"
+      },
+      {
+         "id":17762,
+         "text":"Música romântica"
+      },
+      {
+         "id":17761,
+         "text":"ficheiros confidenciais"
+      },
+      {
+         "id":17760,
+         "text":"sozinho com os meus pensamentos"
+      },
+      {
+         "id":17759,
+         "text":"Montanha no espaço"
+      },
+      {
+         "id":17758,
+         "text":"Centauro enfermeiro"
+      },
+      {
+         "id":17757,
+         "text":"Caos"
+      },
+      {
+         "id":17756,
+         "text":"Amor e futebol"
+      },
+      {
+         "id":17755,
+         "text":"festival de tartes"
+      },
+      {
+         "id":17754,
+         "text":"rosbife"
+      },
+      {
+         "id":17753,
+         "text":"Puma"
+      },
+      {
+         "id":17752,
+         "text":"A sair de pijama"
+      },
+      {
+         "id":17751,
+         "text":"museu de cera"
+      },
+      {
+         "id":17750,
+         "text":"Esboço de um assassino"
+      },
+      {
+         "id":17749,
+         "text":"um pacote muito grande"
+      },
+      {
+         "id":17748,
+         "text":"Lesma com um envelope"
+      },
+      {
+         "id":17747,
+         "text":"Sala de espera"
+      },
+      {
+         "id":17745,
+         "text":"helicóptero familiar"
+      },
+      {
+         "id":17744,
+         "text":"Foca voadora"
+      },
+      {
+         "id":17743,
+         "text":"desisto"
+      },
+      {
+         "id":17742,
+         "text":"família de dinossauros"
+      },
+      {
+         "id":17741,
+         "text":"Avatar"
+      },
+      {
+         "id":17740,
+         "text":"sesta rápida"
+      },
+      {
+         "id":17739,
+         "text":"Mau comportamento"
+      },
+      {
+         "id":17738,
+         "text":"Cocó de cão na rua"
+      },
+      {
+         "id":17737,
+         "text":"Retrospetiva"
+      },
+      {
+         "id":17736,
+         "text":"estás despedido!"
+      },
+      {
+         "id":17735,
+         "text":"Clube de vídeo"
+      },
+      {
+         "id":17734,
+         "text":"A baloiçar"
+      },
+      {
+         "id":17733,
+         "text":"cara com uma carcaça no nariz"
+      },
+      {
+         "id":17732,
+         "text":"príncipe enterrado"
+      },
+      {
+         "id":17731,
+         "text":"Piratas das Caraíbas"
+      },
+      {
+         "id":17730,
+         "text":"chuva de cabeças"
+      },
+      {
+         "id":17729,
+         "text":"Saída pela direita"
+      },
+      {
+         "id":17728,
+         "text":"insónia por causa de pássaros"
+      },
+      {
+         "id":17727,
+         "text":"trabalho a partir de casa"
+      },
+      {
+         "id":17726,
+         "text":"rebuçado amargo"
+      },
+      {
+         "id":17725,
+         "text":"Secretária ajustável"
+      },
+      {
+         "id":17724,
+         "text":"Agente de cinema"
+      },
+      {
+         "id":17722,
+         "text":"Saco com dentes"
+      },
+      {
+         "id":17721,
+         "text":"monstro das sombras"
+      },
+      {
+         "id":17720,
+         "text":"Um gigante com um bebé pequeno"
+      },
+      {
+         "id":17719,
+         "text":"Ama fixe"
+      },
+      {
+         "id":17718,
+         "text":"a espiar a Alemanha"
+      },
+      {
+         "id":17717,
+         "text":"Cartão de cidadão falso"
+      },
+      {
+         "id":17716,
+         "text":"Baleia escondida"
+      },
+      {
+         "id":17715,
+         "text":"O Jogo da Vida"
+      },
+      {
+         "id":17714,
+         "text":"pulseira de pastel de nata"
+      },
+      {
+         "id":17713,
+         "text":"A perder no jogo da forca"
+      },
+      {
+         "id":17712,
+         "text":"gémeos idênticos"
+      },
+      {
+         "id":17711,
+         "text":"desenho de família feito por uma criança"
+      },
+      {
+         "id":17710,
+         "text":"boneco de neve radical"
+      },
+      {
+         "id":17709,
+         "text":"Filósofo"
+      },
+      {
+         "id":17708,
+         "text":"pequeno-almoço na cama"
+      },
+      {
+         "id":17707,
+         "text":"Jogo das escondidas"
+      },
+      {
+         "id":17706,
+         "text":"homens azuis"
+      },
+      {
+         "id":17705,
+         "text":"Ronald McDonald"
+      },
+      {
+         "id":17704,
+         "text":"Extinção dos dinossauros"
+      },
+      {
+         "id":17703,
+         "text":"elefante muito bonito"
+      },
+      {
+         "id":17702,
+         "text":"Tony Carreira"
+      },
+      {
+         "id":17701,
+         "text":"dia da árvore"
+      },
+      {
+         "id":17700,
+         "text":"Perfume fedorento"
+      },
+      {
+         "id":17699,
+         "text":"Metade de um relógio com uma seta a apontar para ele"
+      },
+      {
+         "id":17698,
+         "text":"borboleta a comer"
+      },
+      {
+         "id":17697,
+         "text":"Tu não és meu pai!"
+      },
+      {
+         "id":17696,
+         "text":"As melhoras"
+      },
+      {
+         "id":17695,
+         "text":"muitas flores"
+      },
+      {
+         "id":17694,
+         "text":"Hipopótamo com uma bazuca"
+      },
+      {
+         "id":17693,
+         "text":"acidente na cozinha"
+      },
+      {
+         "id":17692,
+         "text":"Lunático debaixo da cama"
+      },
+      {
+         "id":17691,
+         "text":"Lobo com um íman gigante"
+      },
+      {
+         "id":17690,
+         "text":"a contar uma má notícia ao telefone"
+      },
+      {
+         "id":17689,
+         "text":"Orquestra"
+      },
+      {
+         "id":17688,
+         "text":"O céu"
+      },
+      {
+         "id":17687,
+         "text":"bebida vermelha"
+      },
+      {
+         "id":17686,
+         "text":"Baliza perfeita"
+      },
+      {
+         "id":17685,
+         "text":"Ronaldo"
+      },
+      {
+         "id":17684,
+         "text":"Escândalo"
+      },
+      {
+         "id":17683,
+         "text":"entrevista no Óscar"
+      },
+      {
+         "id":17682,
+         "text":"médico barbudo"
+      },
+      {
+         "id":17681,
+         "text":"Titanic mas só a Rose"
+      },
+      {
+         "id":17680,
+         "text":"Apostas de futebol"
+      },
+      {
+         "id":17679,
+         "text":"calças rasgadas"
+      },
+      {
+         "id":17678,
+         "text":"Manequim"
+      },
+      {
+         "id":17677,
+         "text":"Saco reutilizável"
+      },
+      {
+         "id":17676,
+         "text":"hora da sesta"
+      },
+      {
+         "id":17675,
+         "text":"mistura de frutos secos"
+      },
+      {
+         "id":17674,
+         "text":"carro alugado"
+      },
+      {
+         "id":17673,
+         "text":"A olhar para um autorretrato"
+      },
+      {
+         "id":17672,
+         "text":"Bolo de mel"
+      },
+      {
+         "id":17671,
+         "text":"a disfarçar o facto de se ter mijado nas calças"
+      },
+      {
+         "id":17670,
+         "text":"Cantinho do castigo"
+      },
+      {
+         "id":17669,
+         "text":"animais de meia"
+      },
+      {
+         "id":17668,
+         "text":"Um entrevistador a entrevistar um entrevistador"
+      },
+      {
+         "id":17667,
+         "text":"Estás fora da banda"
+      },
+      {
+         "id":17666,
+         "text":"história de terror contada por um pêssego"
+      },
+      {
+         "id":17665,
+         "text":"Chamada de um assassino"
+      },
+      {
+         "id":17664,
+         "text":"Carrega no botão, recebe bacon"
+      },
+      {
+         "id":17663,
+         "text":"casa de banho pública"
+      },
+      {
+         "id":17662,
+         "text":"o bebé desapareceu"
+      },
+      {
+         "id":17661,
+         "text":"Merda! Não temos seguro!"
+      },
+      {
+         "id":17660,
+         "text":"artista a fazer uma vénia em palco"
+      },
+      {
+         "id":17659,
+         "text":"Últimos momentos do Titanic"
+      },
+      {
+         "id":17658,
+         "text":"o meu passado condena-me"
+      },
+      {
+         "id":17657,
+         "text":"T-shirt engraçada"
+      },
+      {
+         "id":17656,
+         "text":"Doce preso na máquina"
+      },
+      {
+         "id":17655,
+         "text":"M&M"
+      },
+      {
+         "id":17654,
+         "text":"Lesma a pilotar um avião"
+      },
+      {
+         "id":17653,
+         "text":"triturador de lixo"
+      },
+      {
+         "id":17652,
+         "text":"Luvas de guarda-redes a queimar-me a mão"
+      },
+      {
+         "id":17651,
+         "text":"mímico muito barulhento"
+      },
+      {
+         "id":17650,
+         "text":"chinês e mexicano a falar português"
+      },
+      {
+         "id":17649,
+         "text":"Odeio esta lâmpada"
+      },
+      {
+         "id":17648,
+         "text":"campainha de palhaço"
+      },
+      {
+         "id":17647,
+         "text":"Pá pequena demais"
+      },
+      {
+         "id":17646,
+         "text":"Consumismo"
+      },
+      {
+         "id":17645,
+         "text":"Idiota"
+      },
+      {
+         "id":17644,
+         "text":"cogumelo brilhante com um caroço"
+      },
+      {
+         "id":17643,
+         "text":"Bateria feita de bolachas"
+      },
+      {
+         "id":17642,
+         "text":"pato emo"
+      },
+      {
+         "id":17641,
+         "text":"Igreja sombria"
+      },
+      {
+         "id":17640,
+         "text":"Roupa com espinhos"
+      },
+      {
+         "id":17639,
+         "text":"saxofonista com sono"
+      },
+      {
+         "id":17638,
+         "text":"Sou tão rico que comprei este carro"
+      },
+      {
+         "id":17637,
+         "text":"Empalamento por estrelas"
+      },
+      {
+         "id":17636,
+         "text":"arrependimento forte"
+      },
+      {
+         "id":17635,
+         "text":"porque é que há um cavalo na minha quinta?"
+      },
+      {
+         "id":17634,
+         "text":"amigo e inimigo"
+      },
+      {
+         "id":17633,
+         "text":"estátua assustadora"
+      },
+      {
+         "id":17632,
+         "text":"Laser mortal"
+      },
+      {
+         "id":17631,
+         "text":"Dedos grandes nojentos"
+      },
+      {
+         "id":17630,
+         "text":"o final de LOST"
+      },
+      {
+         "id":17629,
+         "text":"a minha lista da Netflix"
+      },
+      {
+         "id":17628,
+         "text":"a fazer um animal com balões"
+      },
+      {
+         "id":17627,
+         "text":"Promessas de Ano Novo"
+      },
+      {
+         "id":17626,
+         "text":"Musculado a puxar um camião"
+      },
+      {
+         "id":17625,
+         "text":"vídeo de gatinhos online"
+      },
+      {
+         "id":17624,
+         "text":"peixe a piscar"
+      },
+      {
+         "id":17623,
+         "text":"nós não devíamos ter comprado esta casa"
+      },
+      {
+         "id":17622,
+         "text":"rato múmia"
+      },
+      {
+         "id":17621,
+         "text":"A vomitar para cima de um bebé"
+      },
+      {
+         "id":17620,
+         "text":"Sim, sr. agente, aquele é o homem que me roubou!"
+      },
+      {
+         "id":17619,
+         "text":"homem das cavernas como advogado"
+      },
+      {
+         "id":17618,
+         "text":"Sopa de minhocas"
+      },
+      {
+         "id":17617,
+         "text":"Franja"
+      },
+      {
+         "id":17616,
+         "text":"palavras"
+      },
+      {
+         "id":17615,
+         "text":"pimenta"
+      },
+      {
+         "id":17614,
+         "text":"Consegues encontrar o pássaro nesta imagem?"
+      },
+      {
+         "id":17613,
+         "text":"cicatriz fixe"
+      },
+      {
+         "id":17612,
+         "text":"venda de plasma"
+      },
+      {
+         "id":17611,
+         "text":"Ninja com ressaca"
+      },
+      {
+         "id":17610,
+         "text":"Steam"
+      },
+      {
+         "id":17609,
+         "text":"Balde de caviar"
+      },
+      {
+         "id":17608,
+         "text":"corrida de tratores"
+      },
+      {
+         "id":17607,
+         "text":"gatinho do vulcão"
+      },
+      {
+         "id":17606,
+         "text":"metade de baixo do Cristo Rei"
+      },
+      {
+         "id":17605,
+         "text":"preto e branco"
+      },
+      {
+         "id":17604,
+         "text":"Thriller"
+      },
+      {
+         "id":17603,
+         "text":"pedra gigante prestes a esmagar um gajo"
+      },
+      {
+         "id":17602,
+         "text":"Harvard"
+      },
+      {
+         "id":17601,
+         "text":"João e Maria"
+      },
+      {
+         "id":17600,
+         "text":"Conto de fadas"
+      },
+      {
+         "id":17599,
+         "text":"Metalúrgico"
+      },
+      {
+         "id":17598,
+         "text":"endiabrado"
+      },
+      {
+         "id":17597,
+         "text":"ela é uma santa"
+      },
+      {
+         "id":17596,
+         "text":"maionese má"
+      },
+      {
+         "id":17595,
+         "text":"doninha a fazer exercício"
+      },
+      {
+         "id":17594,
+         "text":"lagarto sniper"
+      },
+      {
+         "id":17593,
+         "text":"mistura entre saxofone e trompete"
+      },
+      {
+         "id":17592,
+         "text":"frente fria vinda da Antártida"
+      },
+      {
+         "id":17591,
+         "text":"Crianças num musical"
+      },
+      {
+         "id":17590,
+         "text":"a fugir de uma prisão"
+      },
+      {
+         "id":17589,
+         "text":"baloiço de bebé"
+      },
+      {
+         "id":17588,
+         "text":"CEO fedorento"
+      },
+      {
+         "id":17587,
+         "text":"Illuminati"
+      },
+      {
+         "id":17586,
+         "text":"um parque grande numa cidade"
+      },
+      {
+         "id":17585,
+         "text":"guardanapo com uma árvore desenhada"
+      },
+      {
+         "id":17583,
+         "text":"rato a viajar"
+      },
+      {
+         "id":17582,
+         "text":"gajos porreiros"
+      },
+      {
+         "id":17581,
+         "text":"Festa de pijamas"
+      },
+      {
+         "id":17580,
+         "text":"Mota de água com rodas"
+      },
+      {
+         "id":17579,
+         "text":"quase um beijo"
+      },
+      {
+         "id":17578,
+         "text":"tinta fresca"
+      },
+      {
+         "id":17577,
+         "text":"xadrez sem os bispos"
+      },
+      {
+         "id":17576,
+         "text":"Rei de Lisboa"
+      },
+      {
+         "id":17575,
+         "text":"Papa a fazer supino"
+      },
+      {
+         "id":17574,
+         "text":"The Walking Dead"
+      },
+      {
+         "id":17573,
+         "text":"um milhão com os pontos nos lugares errados"
+      },
+      {
+         "id":17572,
+         "text":"Rua com 3 faixas"
+      },
+      {
+         "id":17571,
+         "text":"uma mulher e um troféu de prata"
+      },
+      {
+         "id":17570,
+         "text":"Scanner"
+      },
+      {
+         "id":17569,
+         "text":"The Shining"
+      },
+      {
+         "id":17568,
+         "text":"manga na manga"
+      },
+      {
+         "id":17563,
+         "text":"cadáver na maca"
+      },
+      {
+         "id":17562,
+         "text":"boneco de palito com mãos reais"
+      },
+      {
+         "id":17561,
+         "text":"sumo de pepino"
+      },
+      {
+         "id":17560,
+         "text":"ama jovem"
+      },
+      {
+         "id":17559,
+         "text":"ó pá, não fiques triste com o trânsito"
+      },
+      {
+         "id":17558,
+         "text":"Rodízio de pizza"
+      },
+      {
+         "id":17557,
+         "text":"mordidela de dragão"
+      },
+      {
+         "id":17556,
+         "text":"como é que arranjei este chupão"
+      },
+      {
+         "id":17555,
+         "text":"meu Deus, estou velho!"
+      },
+      {
+         "id":17554,
+         "text":"Um mundo sem fins de semana"
+      },
+      {
+         "id":17553,
+         "text":"HULK TER CALÇAS NOVAS!!!!"
+      },
+      {
+         "id":17552,
+         "text":"festa pelo intercomunicador"
+      },
+      {
+         "id":17551,
+         "text":"bicho-preguiça dentista"
+      },
+      {
+         "id":17550,
+         "text":"Concurso para gigantes"
+      },
+      {
+         "id":17549,
+         "text":"Umbigo de fora"
+      },
+      {
+         "id":17548,
+         "text":"marmelada com queijo envenenada"
+      },
+      {
+         "id":17547,
+         "text":"Sherlock Holmes constipado"
+      },
+      {
+         "id":17546,
+         "text":"hamster a comer um edifício"
+      },
+      {
+         "id":17545,
+         "text":"cuecas de cobra"
+      },
+      {
+         "id":17544,
+         "text":"Aí vem o comboio banana!"
+      },
+      {
+         "id":17543,
+         "text":"Espátulas da morte"
+      },
+      {
+         "id":17542,
+         "text":"Estes sapos são gordos!"
+      },
+      {
+         "id":17541,
+         "text":"o sombrero mais triste do México"
+      },
+      {
+         "id":17540,
+         "text":"rinoceronte com uma cicatriz no chifre"
+      },
+      {
+         "id":17539,
+         "text":"nave do Dr. Eggman"
+      },
+      {
+         "id":17538,
+         "text":"Malta! Esperem aí!"
+      },
+      {
+         "id":17537,
+         "text":"pepino do sul"
+      },
+      {
+         "id":17536,
+         "text":"lava as minhas calças, por favor!"
+      },
+      {
+         "id":17535,
+         "text":"a viajar num marshmallow"
+      },
+      {
+         "id":17534,
+         "text":"Empregado de mesa burro"
+      },
+      {
+         "id":17533,
+         "text":"a palavra-passe do meu Wi-Fi"
+      },
+      {
+         "id":17532,
+         "text":"crise de meia-idade"
+      },
+      {
+         "id":17531,
+         "text":"cirurgia com uma colher"
+      },
+      {
+         "id":17530,
+         "text":"travesseiro a receber pena de morte"
+      },
+      {
+         "id":17529,
+         "text":"nem bem, nem mal, só ok"
+      },
+      {
+         "id":17528,
+         "text":"Uau, que rins grandes!"
+      },
+      {
+         "id":17527,
+         "text":"encher o tanque"
+      },
+      {
+         "id":17526,
+         "text":"sistema solar sem Saturno"
+      },
+      {
+         "id":17525,
+         "text":"a andar depressa"
+      },
+      {
+         "id":17524,
+         "text":"Para de olhar para os meus tentáculos."
+      },
+      {
+         "id":17523,
+         "text":"inserção de brócolos no ânus"
+      },
+      {
+         "id":17522,
+         "text":"cão salsicha a jogar ténis"
+      },
+      {
+         "id":17521,
+         "text":"música de funeral num banjo"
+      },
+      {
+         "id":17520,
+         "text":"metade pizza, metade bolo"
+      },
+      {
+         "id":17519,
+         "text":"Golfinho violento"
+      },
+      {
+         "id":17518,
+         "text":"gnomo chofer"
+      },
+      {
+         "id":17517,
+         "text":"Eça de Queirós a espirrar"
+      },
+      {
+         "id":17516,
+         "text":"torradeira feia"
+      },
+      {
+         "id":17515,
+         "text":"E se o alfabeto fosse totalmente diferente"
+      },
+      {
+         "id":17514,
+         "text":"A assassinar alguém apenas com pensamentos"
+      },
+      {
+         "id":17513,
+         "text":"Bola triste"
+      },
+      {
+         "id":17512,
+         "text":"zoo humano"
+      },
+      {
+         "id":17511,
+         "text":"Prisão de ventre"
+      },
+      {
+         "id":17509,
+         "text":"o pesadelo de um lenhador"
+      },
+      {
+         "id":17508,
+         "text":"Tom Hanks"
+      },
+      {
+         "id":17507,
+         "text":"a descer as escadas nu"
+      },
+      {
+         "id":17506,
+         "text":"pastel de nata a saltar"
+      },
+      {
+         "id":17505,
+         "text":"o Rui Veloso com um arco e flechas"
+      },
+      {
+         "id":17504,
+         "text":"De Repente, 30"
+      },
+      {
+         "id":17503,
+         "text":"Pós-festa"
+      },
+      {
+         "id":17502,
+         "text":"Assassino no retrovisor"
+      },
+      {
+         "id":17501,
+         "text":"Emboscada"
+      },
+      {
+         "id":17500,
+         "text":"Campo espacial"
+      },
+      {
+         "id":17499,
+         "text":"barba de abelhas"
+      },
+      {
+         "id":17498,
+         "text":"empregada idosa"
+      },
+      {
+         "id":17497,
+         "text":"uva de vinho"
+      },
+      {
+         "id":17496,
+         "text":"candidato a presidente da câmara"
+      },
+      {
+         "id":17495,
+         "text":"Medo de verdade ou consequência"
+      },
+      {
+         "id":17494,
+         "text":"dia de lavar roupa"
+      },
+      {
+         "id":17493,
+         "text":"Sabre de luz"
+      },
+      {
+         "id":17492,
+         "text":"Amigos com benefícios"
+      },
+      {
+         "id":17491,
+         "text":"Coberto de glitter"
+      },
+      {
+         "id":17490,
+         "text":"Recarga"
+      },
+      {
+         "id":17489,
+         "text":"Mulher com vestido triangular"
+      },
+      {
+         "id":17488,
+         "text":"Maçã criminosa"
+      },
+      {
+         "id":17487,
+         "text":"lobisomens na universidade"
+      },
+      {
+         "id":17486,
+         "text":"Canalhas completos"
+      },
+      {
+         "id":17485,
+         "text":"vergonha"
+      },
+      {
+         "id":17484,
+         "text":"o lugar para onde vão os guarda-chuvas perdidos"
+      },
+      {
+         "id":17483,
+         "text":"Campainha de hotel"
+      },
+      {
+         "id":17482,
+         "text":"aquele mago do Harry Potter"
+      },
+      {
+         "id":17481,
+         "text":"a interromper um casamento"
+      },
+      {
+         "id":17480,
+         "text":"Triângulo das Bermudas"
+      },
+      {
+         "id":17479,
+         "text":"xadrez humano"
+      },
+      {
+         "id":17478,
+         "text":"lembranças de quando eu tinha amigos"
+      },
+      {
+         "id":17477,
+         "text":"um tipo de massa instantânea nunca antes vista"
+      },
+      {
+         "id":17476,
+         "text":"cabelo que criou vida"
+      },
+      {
+         "id":17475,
+         "text":"Patos poderosos"
+      },
+      {
+         "id":17474,
+         "text":"fichas de fliper"
+      },
+      {
+         "id":17473,
+         "text":"Menina centauro"
+      },
+      {
+         "id":17472,
+         "text":"Chapéu de capitão"
+      },
+      {
+         "id":17471,
+         "text":"um botão em falta"
+      },
+      {
+         "id":17470,
+         "text":"gémeos a brigar com gémeos"
+      },
+      {
+         "id":17469,
+         "text":"Bacon na cama"
+      },
+      {
+         "id":17468,
+         "text":"gatinho com uma bazuca"
+      },
+      {
+         "id":17467,
+         "text":"empregado de mesa extremamente atraente"
+      },
+      {
+         "id":17466,
+         "text":"Wolverine bebé"
+      },
+      {
+         "id":17465,
+         "text":"a explodir a lua"
+      },
+      {
+         "id":17464,
+         "text":"musical com robôs"
+      },
+      {
+         "id":17463,
+         "text":"Casino"
+      },
+      {
+         "id":17462,
+         "text":"baratas a comer bolo"
+      },
+      {
+         "id":17461,
+         "text":"alguns dos distritos de Portugal"
+      },
+      {
+         "id":17460,
+         "text":"Xutos & Pontapés"
+      },
+      {
+         "id":17459,
+         "text":"árvore preguiçosa"
+      },
+      {
+         "id":17458,
+         "text":"Feliz aniversário! Toma, o meu dedo."
+      },
+      {
+         "id":17457,
+         "text":"boneco de matraquilhos"
+      },
+      {
+         "id":17456,
+         "text":"o festival da boa vizinhança"
+      },
+      {
+         "id":17455,
+         "text":"Ladrão de picles"
+      },
+      {
+         "id":17454,
+         "text":"Cthulhu"
+      },
+      {
+         "id":17453,
+         "text":"3 deitado com umas linhas a sair"
+      },
+      {
+         "id":17452,
+         "text":"um peito que parece uma cara"
+      },
+      {
+         "id":17451,
+         "text":"4 tipos de chaves diferentes"
+      },
+      {
+         "id":17450,
+         "text":"a comer pessoas para sobreviver"
+      },
+      {
+         "id":17449,
+         "text":"prisão cheia"
+      },
+      {
+         "id":17448,
+         "text":"A cena do crime é um aquário"
+      },
+      {
+         "id":17447,
+         "text":"pão de batata"
+      },
+      {
+         "id":17446,
+         "text":"bisca com apenas uma carta"
+      },
+      {
+         "id":17445,
+         "text":"Somos Portugal"
+      },
+      {
+         "id":17444,
+         "text":"A sacar música e um filme"
+      },
+      {
+         "id":17443,
+         "text":"O próximo presidente"
+      },
+      {
+         "id":17442,
+         "text":"vídeo da Beyoncé"
+      },
+      {
+         "id":17441,
+         "text":"Hércules"
+      },
+      {
+         "id":17440,
+         "text":"marcha de animais"
+      },
+      {
+         "id":17439,
+         "text":"roupas de couro"
+      },
+      {
+         "id":17438,
+         "text":"careta discreta"
+      },
+      {
+         "id":17437,
+         "text":"Ah não! Um zombi!"
+      },
+      {
+         "id":17436,
+         "text":"papel de parede assustador"
+      },
+      {
+         "id":17435,
+         "text":"uma bolsa cheia de criptonite"
+      },
+      {
+         "id":17433,
+         "text":"Esqueci-me do paraquedas!"
+      },
+      {
+         "id":17432,
+         "text":"A Antiguidade"
+      },
+      {
+         "id":17431,
+         "text":"falhei o detector de mentiras"
+      },
+      {
+         "id":17430,
+         "text":"família de palhaços"
+      },
+      {
+         "id":17429,
+         "text":"um mapa de Nárnia"
+      },
+      {
+         "id":17428,
+         "text":"urso-polar a beber uma cerveja"
+      },
+      {
+         "id":17427,
+         "text":"um coala escritor"
+      },
+      {
+         "id":17426,
+         "text":"Máquina de fazer dinheiro"
+      },
+      {
+         "id":17425,
+         "text":"eu “amo-te”"
+      },
+      {
+         "id":17424,
+         "text":"Promoção: Sapatinhos de bebé, nunca usados"
+      },
+      {
+         "id":17423,
+         "text":"Surfar ou morrer!"
+      },
+      {
+         "id":17422,
+         "text":"flocos de milho sem leite"
+      },
+      {
+         "id":17421,
+         "text":"Nesquik"
+      },
+      {
+         "id":17420,
+         "text":"Romã."
+      },
+      {
+         "id":17419,
+         "text":"Cartão de crédito"
+      },
+      {
+         "id":17418,
+         "text":"Mulher a segurar um garfo gigante"
+      },
+      {
+         "id":17417,
+         "text":"Já passaram 3 anos?"
+      },
+      {
+         "id":17416,
+         "text":"calendário maia"
+      },
+      {
+         "id":17415,
+         "text":"Loja de colchões"
+      },
+      {
+         "id":17414,
+         "text":"Jaguar"
+      },
+      {
+         "id":17413,
+         "text":"aquele clipe de papel que aparece no Word"
+      },
+      {
+         "id":17412,
+         "text":"saqueta de chá"
+      },
+      {
+         "id":17411,
+         "text":"Quero café!"
+      },
+      {
+         "id":17410,
+         "text":"Gato a morar numa casinha de cão"
+      },
+      {
+         "id":17409,
+         "text":"ordem alfabética"
+      },
+      {
+         "id":17408,
+         "text":"cavalo com cinto de segurança"
+      },
+      {
+         "id":17407,
+         "text":"olhos a flutuar"
+      },
+      {
+         "id":17406,
+         "text":"cabelo de homem das cavernas"
+      },
+      {
+         "id":17405,
+         "text":"Não toques nisso!"
+      },
+      {
+         "id":17404,
+         "text":"calças de fato de treino"
+      },
+      {
+         "id":17403,
+         "text":"esta banda desenhada é horrível"
+      },
+      {
+         "id":17402,
+         "text":"Brutal"
+      },
+      {
+         "id":17401,
+         "text":"Dinheiro sujo"
+      },
+      {
+         "id":17400,
+         "text":"prato na cabeça"
+      },
+      {
+         "id":17399,
+         "text":"O melhor pai do mundo"
+      },
+      {
+         "id":17398,
+         "text":"formiga corajosa"
+      },
+      {
+         "id":17397,
+         "text":"amigo imaginário"
+      },
+      {
+         "id":17396,
+         "text":"Ratinho num casulo"
+      },
+      {
+         "id":17395,
+         "text":"Antiquário"
+      },
+      {
+         "id":17394,
+         "text":"empregado de mesa insano"
+      },
+      {
+         "id":17393,
+         "text":"A malta do andar de cima faz muito barulho"
+      },
+      {
+         "id":17392,
+         "text":"Panda musculado"
+      },
+      {
+         "id":17391,
+         "text":"Marioneta a fumar"
+      },
+      {
+         "id":17390,
+         "text":"mau hálito"
+      },
+      {
+         "id":17389,
+         "text":"uma mistura entre o Natal e o Halloween"
+      },
+      {
+         "id":17388,
+         "text":"anel de promessa"
+      },
+      {
+         "id":17387,
+         "text":"tarte de cobras"
+      },
+      {
+         "id":17386,
+         "text":"médico assassino"
+      },
+      {
+         "id":17385,
+         "text":"balde com anéis"
+      },
+      {
+         "id":17384,
+         "text":"T-shirt ao contrário"
+      },
+      {
+         "id":17383,
+         "text":"a fazer batota no jogo do galo"
+      },
+      {
+         "id":17382,
+         "text":"morcego meigo"
+      },
+      {
+         "id":17381,
+         "text":"sopa envenenada"
+      },
+      {
+         "id":17380,
+         "text":"humidade"
+      },
+      {
+         "id":17379,
+         "text":"muito engraçado"
+      },
+      {
+         "id":17378,
+         "text":"cruzamento perigoso"
+      },
+      {
+         "id":17377,
+         "text":"molho de tomate picante"
+      },
+      {
+         "id":17376,
+         "text":"o rabo desse cão"
+      },
+      {
+         "id":17375,
+         "text":"a loira do Big Brother"
+      },
+      {
+         "id":17374,
+         "text":"trator sem uma das rodas"
+      },
+      {
+         "id":17373,
+         "text":"a fingir que lê"
+      },
+      {
+         "id":17372,
+         "text":"sobras de comida"
+      },
+      {
+         "id":17371,
+         "text":"a mãe e o pai a dar um beijo"
+      },
+      {
+         "id":17370,
+         "text":"torradeira voadora"
+      },
+      {
+         "id":17369,
+         "text":"excesso de cáries"
+      },
+      {
+         "id":17368,
+         "text":"Quem Quer Ser Milionário?"
+      },
+      {
+         "id":17367,
+         "text":"Comboio voador"
+      },
+      {
+         "id":17366,
+         "text":"gaita de foles sensual"
+      },
+      {
+         "id":17365,
+         "text":"Jack, o Estripador"
+      },
+      {
+         "id":17364,
+         "text":"Pessoa com um chicote"
+      },
+      {
+         "id":17363,
+         "text":"Rodízio até dizer chega"
+      },
+      {
+         "id":17362,
+         "text":"castelo insuflável"
+      },
+      {
+         "id":17361,
+         "text":"manhã de sábado"
+      },
+      {
+         "id":17360,
+         "text":"Terapeuta aborrecido"
+      },
+      {
+         "id":17359,
+         "text":"homem das cavernas a descobrir novas tecnologias"
+      },
+      {
+         "id":17358,
+         "text":"erva venenosa"
+      },
+      {
+         "id":17357,
+         "text":"Motorista de camião com uma bela cartola"
+      },
+      {
+         "id":17356,
+         "text":"Moisés feito de LEGO"
+      },
+      {
+         "id":17355,
+         "text":"As Cinquenta Sombras de Grey"
+      },
+      {
+         "id":17354,
+         "text":"festa de 15 anos"
+      },
+      {
+         "id":17353,
+         "text":"pesadelo com um dentista"
+      },
+      {
+         "id":17352,
+         "text":"biquíni mofado"
+      },
+      {
+         "id":17351,
+         "text":"Programa do Herman José"
+      },
+      {
+         "id":17350,
+         "text":"hospital das sereias"
+      },
+      {
+         "id":17349,
+         "text":"mordomo a dormir no trabalho"
+      },
+      {
+         "id":17348,
+         "text":"Pessoa que não para de se queixar"
+      },
+      {
+         "id":17347,
+         "text":"calças de ganga muito caras"
+      },
+      {
+         "id":17346,
+         "text":"o gato do Tom e Jerry"
+      },
+      {
+         "id":17345,
+         "text":"lua de mel no espaço"
+      },
+      {
+         "id":17344,
+         "text":"unha do pé cortada"
+      },
+      {
+         "id":17343,
+         "text":"sonâmbulo a jogar golfe"
+      },
+      {
+         "id":17342,
+         "text":"A ver o pôr do sol"
+      },
+      {
+         "id":17341,
+         "text":"Sela para beija-flor"
+      },
+      {
+         "id":17340,
+         "text":"A brincar às lutas"
+      },
+      {
+         "id":17339,
+         "text":"Profeta"
+      },
+      {
+         "id":17338,
+         "text":"o gajo dança bem"
+      },
+      {
+         "id":17337,
+         "text":"um círculo perfeito"
+      },
+      {
+         "id":17336,
+         "text":"fogos de artifício muito fracos"
+      },
+      {
+         "id":17335,
+         "text":"Pensamentos profundos"
+      },
+      {
+         "id":17334,
+         "text":"Balcão de granito"
+      },
+      {
+         "id":17333,
+         "text":"veneno de alce"
+      },
+      {
+         "id":17332,
+         "text":"sandes com bacon, picles, alface, sem tomate"
+      },
+      {
+         "id":17331,
+         "text":"abelha a vomitar"
+      },
+      {
+         "id":17330,
+         "text":"lápide do Minotauro"
+      },
+      {
+         "id":17329,
+         "text":"chamada na casa da árvore"
+      },
+      {
+         "id":17328,
+         "text":"Space Invaders"
+      },
+      {
+         "id":17327,
+         "text":"Boy band"
+      },
+      {
+         "id":17326,
+         "text":"Palhaço massagista"
+      },
+      {
+         "id":17325,
+         "text":"um desenho num telemóvel"
+      },
+      {
+         "id":17324,
+         "text":"Arroz"
+      },
+      {
+         "id":17323,
+         "text":"piscina de leite"
+      },
+      {
+         "id":17322,
+         "text":"uma mala que só tem fumo"
+      },
+      {
+         "id":17321,
+         "text":"a bater num gongo com um taco de basebol"
+      },
+      {
+         "id":17320,
+         "text":"sobrancelha desenhada"
+      },
+      {
+         "id":17319,
+         "text":"uma mistura de faca, garfo e colher"
+      },
+      {
+         "id":17318,
+         "text":"O cão está a olhar para nós"
+      },
+      {
+         "id":17317,
+         "text":"génio da rua"
+      },
+      {
+         "id":17316,
+         "text":"as cinzas do avô"
+      },
+      {
+         "id":17315,
+         "text":"como dar um nó numa gravata-borboleta"
+      },
+      {
+         "id":17314,
+         "text":"queijo creme e queijo flamengo"
+      },
+      {
+         "id":17313,
+         "text":"Táxi alienígena"
+      },
+      {
+         "id":17312,
+         "text":"Deixei cair o telemóvel na sanita"
+      },
+      {
+         "id":17311,
+         "text":"cara de martelo"
+      },
+      {
+         "id":17310,
+         "text":"assassinato de uma ovelha"
+      },
+      {
+         "id":17309,
+         "text":"moldura de massa"
+      },
+      {
+         "id":17308,
+         "text":"uma liquidificadora e mais umas coisas"
+      },
+      {
+         "id":17307,
+         "text":"Livre estou! Livre estou!"
+      },
+      {
+         "id":17306,
+         "text":"Faca congelada"
+      },
+      {
+         "id":17305,
+         "text":"Rinoceronte com maquilhagem"
+      },
+      {
+         "id":17304,
+         "text":"Leão dançarino"
+      },
+      {
+         "id":17303,
+         "text":"Shrek 2"
+      },
+      {
+         "id":17302,
+         "text":"macaco engraçado"
+      },
+      {
+         "id":17301,
+         "text":"sumo de ameixa"
+      },
+      {
+         "id":17300,
+         "text":"ciclopes num encontro"
+      },
+      {
+         "id":17299,
+         "text":"a maçã envenenada que a Branca de Neve mordeu"
+      },
+      {
+         "id":17298,
+         "text":"Parece o Stephen King"
+      },
+      {
+         "id":17297,
+         "text":"retweet acidental"
+      },
+      {
+         "id":17296,
+         "text":"Elvis Presley mas é um esqueleto"
+      },
+      {
+         "id":17295,
+         "text":"gajo apaixonado por um feto"
+      },
+      {
+         "id":17294,
+         "text":"Ataque das lâmpadas"
+      },
+      {
+         "id":17293,
+         "text":"peixe gigante a olhar pela janela"
+      },
+      {
+         "id":17292,
+         "text":"Odeio 3D"
+      },
+      {
+         "id":17291,
+         "text":"enigma perigoso"
+      },
+      {
+         "id":17290,
+         "text":"ovos de pavão"
+      },
+      {
+         "id":17289,
+         "text":"NSFW"
+      },
+      {
+         "id":17288,
+         "text":"não consigo abrir o ficheiro"
+      },
+      {
+         "id":17287,
+         "text":"monstros a conviver com pessoas"
+      },
+      {
+         "id":17286,
+         "text":"Bicho-papão"
+      },
+      {
+         "id":17285,
+         "text":"Cato do inverno"
+      },
+      {
+         "id":17284,
+         "text":"a cantar o hino com as mãos trocadas"
+      },
+      {
+         "id":17283,
+         "text":"mariposas mortais"
+      },
+      {
+         "id":17282,
+         "text":"A minha lista de desejos"
+      },
+      {
+         "id":17281,
+         "text":"a beber casualmente"
+      },
+      {
+         "id":17280,
+         "text":"nadador profissional"
+      },
+      {
+         "id":17279,
+         "text":"Olhos no lugar errado"
+      },
+      {
+         "id":17278,
+         "text":"Palíndromo"
+      },
+      {
+         "id":17277,
+         "text":"O galo ama o lago"
+      },
+      {
+         "id":17276,
+         "text":"viciado em café"
+      },
+      {
+         "id":17275,
+         "text":"Vou comer estes cãozinhos!"
+      },
+      {
+         "id":17274,
+         "text":"vampiro e alho"
+      },
+      {
+         "id":17273,
+         "text":"a fazer turismo numa gruta"
+      },
+      {
+         "id":17272,
+         "text":"foto de um bolo no Instagram"
+      },
+      {
+         "id":17271,
+         "text":"Inflação"
+      },
+      {
+         "id":17270,
+         "text":"Petit gâteau"
+      },
+      {
+         "id":17269,
+         "text":"Pato Donald"
+      },
+      {
+         "id":17268,
+         "text":"bebé punk"
+      },
+      {
+         "id":17267,
+         "text":"Enganado na Internet"
+      },
+      {
+         "id":17266,
+         "text":"corretor que falha sempre"
+      },
+      {
+         "id":17265,
+         "text":"foto desfocada"
+      },
+      {
+         "id":17264,
+         "text":"calotas polares a derreter"
+      },
+      {
+         "id":17263,
+         "text":"aqueles sanduíches gigantes de festa"
+      },
+      {
+         "id":17262,
+         "text":"Isto é guerra"
+      },
+      {
+         "id":17261,
+         "text":"Panela de pressão"
+      },
+      {
+         "id":17260,
+         "text":"uma mistura de homem e morsa"
+      },
+      {
+         "id":17259,
+         "text":"Quadrilha"
+      },
+      {
+         "id":17258,
+         "text":"queijo suíço sem os buracos"
+      },
+      {
+         "id":17257,
+         "text":"lagosta com nunchaku"
+      },
+      {
+         "id":17256,
+         "text":"Não há oxigénio suficiente"
+      },
+      {
+         "id":17255,
+         "text":"ralador"
+      },
+      {
+         "id":17254,
+         "text":"parabéns"
+      },
+      {
+         "id":17253,
+         "text":"A perder uma perna"
+      },
+      {
+         "id":17252,
+         "text":"muito calmo"
+      },
+      {
+         "id":17250,
+         "text":"desempregado com estilo"
+      },
+      {
+         "id":17249,
+         "text":"coscuvilhice de velhota"
+      },
+      {
+         "id":17248,
+         "text":"ganhou um cheque gigante"
+      },
+      {
+         "id":17247,
+         "text":"A passar à frente na fila"
+      },
+      {
+         "id":17246,
+         "text":"Blurred Lines"
+      },
+      {
+         "id":17245,
+         "text":"Mágico muito mau"
+      },
+      {
+         "id":17244,
+         "text":"Mosquito bailarino"
+      },
+      {
+         "id":17243,
+         "text":"Estou a sufocar!!!1"
+      },
+      {
+         "id":17242,
+         "text":"sauna amaldiçoada"
+      },
+      {
+         "id":17241,
+         "text":"vestiário de porcos"
+      },
+      {
+         "id":17240,
+         "text":"Legendas?"
+      },
+      {
+         "id":17239,
+         "text":"O Fantasma da Ópera a tomar banho"
+      },
+      {
+         "id":17238,
+         "text":"teatro da Broadway"
+      },
+      {
+         "id":17237,
+         "text":"os Backyardigans"
+      },
+      {
+         "id":17236,
+         "text":"Zombi na lua"
+      },
+      {
+         "id":17235,
+         "text":"os mullets estão de volta"
+      },
+      {
+         "id":17234,
+         "text":"Pânico em direto"
+      },
+      {
+         "id":17233,
+         "text":"Podcasts"
+      },
+      {
+         "id":17232,
+         "text":"isto não parece uma peruca, mas é"
+      },
+      {
+         "id":17231,
+         "text":"Não consigo controlar a minha mão!"
+      },
+      {
+         "id":17230,
+         "text":"Ajuda-me! Estou coberto de sanguessugas!"
+      },
+      {
+         "id":17229,
+         "text":"cão a sonhar com fantasmas"
+      },
+      {
+         "id":17228,
+         "text":"Papel ou plástico?"
+      },
+      {
+         "id":17227,
+         "text":"Arquiteto"
+      },
+      {
+         "id":17226,
+         "text":"umbigo sujo"
+      },
+      {
+         "id":17225,
+         "text":"a parar o soluço"
+      },
+      {
+         "id":17224,
+         "text":"Napoleão montado num esquilo"
+      },
+      {
+         "id":17223,
+         "text":"James Bond mulher"
+      },
+      {
+         "id":17222,
+         "text":"Disneyland Paris"
+      },
+      {
+         "id":17221,
+         "text":"o fim do mundo"
+      },
+      {
+         "id":17220,
+         "text":"vigilância do FBI"
+      },
+      {
+         "id":17219,
+         "text":"Toda a gente sobreviveu"
+      },
+      {
+         "id":17218,
+         "text":"94 em números romanos"
+      },
+      {
+         "id":17217,
+         "text":"quarto temático"
+      },
+      {
+         "id":17216,
+         "text":"a usar um código QR"
+      },
+      {
+         "id":17215,
+         "text":"arrependo-me desta tatuagem"
+      },
+      {
+         "id":17214,
+         "text":"guerra mas toda a gente está drogada"
+      },
+      {
+         "id":17213,
+         "text":"Pedra no rim"
+      },
+      {
+         "id":17212,
+         "text":"ONU"
+      },
+      {
+         "id":17211,
+         "text":"a pergunta do milhão"
+      },
+      {
+         "id":17210,
+         "text":"o Dom Quixote a lutar com o moinho de vento"
+      },
+      {
+         "id":17209,
+         "text":"Cama elástica no espaço"
+      },
+      {
+         "id":17208,
+         "text":"Justin Bieber triste"
+      },
+      {
+         "id":17207,
+         "text":"O Senhor dos Anéis"
+      },
+      {
+         "id":17206,
+         "text":"estou a receber um fax"
+      },
+      {
+         "id":17205,
+         "text":"Fórmula 1"
+      },
+      {
+         "id":17204,
+         "text":"Vencedor da corrida de cavalos"
+      },
+      {
+         "id":17203,
+         "text":"o que toda a gente acha de <RANDOM_PLAYER_NAME>"
+      },
+      {
+         "id":17202,
+         "text":"<RANDOM_PLAYER_NAME> é o máximo"
+      },
+      {
+         "id":17201,
+         "text":"<RANDOM_PLAYER_NAME>"
+      },
+      {
+         "id":17200,
+         "text":"Hora de Aventura"
+      },
+      {
+         "id":17199,
+         "text":"mania da limpeza"
+      },
+      {
+         "id":17198,
+         "text":"guerra de unicórnios"
+      },
+      {
+         "id":17197,
+         "text":"a peidar pela janela"
+      },
+      {
+         "id":17196,
+         "text":"gato gigante a atacar uma igreja"
+      },
+      {
+         "id":17195,
+         "text":"Urina"
+      },
+      {
+         "id":17194,
+         "text":"pessimista mas feliz mesmo assim"
+      },
+      {
+         "id":17193,
+         "text":"Telenovela mexicana"
+      },
+      {
+         "id":17192,
+         "text":"Exercício de confiança"
+      },
+      {
+         "id":17191,
+         "text":"o outro lado de um buraco negro"
+      },
+      {
+         "id":17190,
+         "text":"brócolo gigante"
+      },
+      {
+         "id":17189,
+         "text":"comida da Atlântida"
+      },
+      {
+         "id":17188,
+         "text":"Xeque-mate"
+      },
+      {
+         "id":17187,
+         "text":"tempestade num copo de água"
+      },
+      {
+         "id":17186,
+         "text":"rotina da manhã"
+      },
+      {
+         "id":17185,
+         "text":"diversão com algemas"
+      },
+      {
+         "id":17184,
+         "text":"Cirurgia cerebral é muito fácil!"
+      },
+      {
+         "id":17183,
+         "text":"a malta que perdeu na lotaria"
+      },
+      {
+         "id":17182,
+         "text":"bilhar só com 4 bolas"
+      },
+      {
+         "id":17181,
+         "text":"Godzilla x Cristo Rei"
+      },
+      {
+         "id":17180,
+         "text":"Duplo"
+      },
+      {
+         "id":17179,
+         "text":"a pessoa do espelho é má"
+      },
+      {
+         "id":17178,
+         "text":"#tbt"
+      },
+      {
+         "id":17177,
+         "text":"este é o menor violino do mundo a tocar uma música triste para ti"
+      },
+      {
+         "id":17176,
+         "text":"Peter Pan a vender carros"
+      },
+      {
+         "id":17175,
+         "text":"exorcismo divertido"
+      },
+      {
+         "id":17174,
+         "text":"Geometria, talvez?"
+      },
+      {
+         "id":17173,
+         "text":"pinguim morto-vivo"
+      },
+      {
+         "id":17172,
+         "text":"briga na discoteca"
+      },
+      {
+         "id":17171,
+         "text":"Mikado"
+      },
+      {
+         "id":17170,
+         "text":"massagem incrível"
+      },
+      {
+         "id":17169,
+         "text":"um nerd"
+      },
+      {
+         "id":17168,
+         "text":"Ó pá, que é isso, avó?!"
+      },
+      {
+         "id":17167,
+         "text":"Daft Punk a comer gelado"
+      },
+      {
+         "id":17166,
+         "text":"cores do arco-íris ao contrário"
+      },
+      {
+         "id":17165,
+         "text":"comida de cão sabor a carne"
+      },
+      {
+         "id":17164,
+         "text":"Romeu e Julieta"
+      },
+      {
+         "id":17163,
+         "text":"uma carta de Yu-Gi-Oh!"
+      },
+      {
+         "id":17162,
+         "text":"a pior banda do mundo"
+      },
+      {
+         "id":17161,
+         "text":"um desenho horrível de uma tartaruga"
+      },
+      {
+         "id":17160,
+         "text":"Batatinha"
+      },
+      {
+         "id":17159,
+         "text":"Falta uma cama neste quarto!"
+      },
+      {
+         "id":17158,
+         "text":"castelo de banana"
+      },
+      {
+         "id":17157,
+         "text":"Gato canhoto"
+      },
+      {
+         "id":17156,
+         "text":"o miúdo de quem ninguém gosta na escola"
+      },
+      {
+         "id":17155,
+         "text":"A superar um amor"
+      },
+      {
+         "id":17154,
+         "text":"Haters de ópera"
+      },
+      {
+         "id":17153,
+         "text":"barata a viver numa orelha"
+      },
+      {
+         "id":17152,
+         "text":"Bom odor corporal"
+      },
+      {
+         "id":17151,
+         "text":"grafiti muito bem feito"
+      },
+      {
+         "id":17150,
+         "text":"duas Polly Pockets"
+      },
+      {
+         "id":17149,
+         "text":"arco-íris duplo"
+      },
+      {
+         "id":17148,
+         "text":"Feminismo"
+      },
+      {
+         "id":17147,
+         "text":"o médico a criar o Frankenstein"
+      },
+      {
+         "id":17146,
+         "text":"Desportos radicais"
+      },
+      {
+         "id":17145,
+         "text":"cão com visão de raios X"
+      },
+      {
+         "id":17144,
+         "text":"tapete felpudo"
+      },
+      {
+         "id":17143,
+         "text":"família tradicional portuguesa"
+      },
+      {
+         "id":17142,
+         "text":"uma granada que parece ter uns 100 anos"
+      },
+      {
+         "id":17141,
+         "text":"A viver com o Pai Natal"
+      },
+      {
+         "id":17140,
+         "text":"Sapatilhas muito giras"
+      },
+      {
+         "id":17139,
+         "text":"emprego novo"
+      },
+      {
+         "id":17138,
+         "text":"peru a assaltar um banco"
+      },
+      {
+         "id":17137,
+         "text":"festa da fruta"
+      },
+      {
+         "id":17136,
+         "text":"a dar uma volta de mota de água"
+      },
+      {
+         "id":17135,
+         "text":"Miúda chata"
+      },
+      {
+         "id":17134,
+         "text":"tatuagem no rabo"
+      },
+      {
+         "id":17133,
+         "text":"Amor entre lulas"
+      },
+      {
+         "id":17132,
+         "text":"grupo de improviso"
+      },
+      {
+         "id":17131,
+         "text":"Acidentezinho na guilhotina"
+      },
+      {
+         "id":17130,
+         "text":"pessoa a testar um microfone"
+      },
+      {
+         "id":17129,
+         "text":"Não comas as minhas bolachas"
+      },
+      {
+         "id":17128,
+         "text":"a pentear a crina do cavalo"
+      },
+      {
+         "id":17127,
+         "text":"briga entre uma cadeira e uma mesa"
+      },
+      {
+         "id":17126,
+         "text":"Jantar vegano"
+      },
+      {
+         "id":17125,
+         "text":"adepto de futebol"
+      },
+      {
+         "id":17124,
+         "text":"aquelas facas que os reclusos usam para escapar"
+      },
+      {
+         "id":17123,
+         "text":"as meninas mimadas de Beverly Hills"
+      },
+      {
+         "id":17122,
+         "text":"Dexter"
+      },
+      {
+         "id":17121,
+         "text":"fatos de treino em promoção"
+      },
+      {
+         "id":17120,
+         "text":"Cavaleiro a tocar guitarra"
+      },
+      {
+         "id":17119,
+         "text":"médico sonâmbulo"
+      },
+      {
+         "id":17118,
+         "text":"Tartaruga em coma"
+      },
+      {
+         "id":17117,
+         "text":"cavalo às riscas"
+      },
+      {
+         "id":17116,
+         "text":"três desejos"
+      },
+      {
+         "id":17115,
+         "text":"cansaço por ficar abraçado"
+      },
+      {
+         "id":17114,
+         "text":"a olhar para a sopa no fogão"
+      },
+      {
+         "id":17113,
+         "text":"piada de toc-toc"
+      },
+      {
+         "id":17112,
+         "text":"Neblina"
+      },
+      {
+         "id":17111,
+         "text":"um gajo com uma capa"
+      },
+      {
+         "id":17110,
+         "text":"toda a gente de biquíni no escritório"
+      },
+      {
+         "id":17109,
+         "text":"Pipocas a rebentar"
+      },
+      {
+         "id":17108,
+         "text":"velhote a empinar um papagaio"
+      },
+      {
+         "id":17107,
+         "text":"guerra com pistolas de água"
+      },
+      {
+         "id":17106,
+         "text":"vírus de computador"
+      },
+      {
+         "id":17105,
+         "text":"Estátua de gelo"
+      },
+      {
+         "id":17104,
+         "text":"bezerro a comer bacon"
+      },
+      {
+         "id":17103,
+         "text":"o chão é lava"
+      },
+      {
+         "id":17102,
+         "text":"Terror"
+      },
+      {
+         "id":17101,
+         "text":"a chorar e a comer"
+      },
+      {
+         "id":17100,
+         "text":"Gandalf a casar"
+      },
+      {
+         "id":17099,
+         "text":"padre de férias"
+      },
+      {
+         "id":17098,
+         "text":"a lamber uma moeda"
+      },
+      {
+         "id":17097,
+         "text":"facada na cara"
+      },
+      {
+         "id":17096,
+         "text":"foto de alguém com uns lasers atrás"
+      },
+      {
+         "id":17095,
+         "text":"o filme que tem um velho e um miúdo no carro"
+      },
+      {
+         "id":17094,
+         "text":"Lobo de cuecas"
+      },
+      {
+         "id":17093,
+         "text":"toda a gente sabe que tu és careca"
+      },
+      {
+         "id":17092,
+         "text":"Gajo louco a rir"
+      },
+      {
+         "id":17091,
+         "text":"dia de levar as crianças ao trabalho"
+      },
+      {
+         "id":17090,
+         "text":"Ratos a abraçar-se"
+      },
+      {
+         "id":17089,
+         "text":"clone que correu mal"
+      },
+      {
+         "id":17088,
+         "text":"Madonna"
+      },
+      {
+         "id":17087,
+         "text":"rei de abanar o rabo"
+      },
+      {
+         "id":17086,
+         "text":"coelho pré-histórico"
+      },
+      {
+         "id":17085,
+         "text":"branqueamento dentário"
+      },
+      {
+         "id":17084,
+         "text":"Comboio fantasma"
+      },
+      {
+         "id":17083,
+         "text":"nuvem que parece o Darth Vader"
+      },
+      {
+         "id":17082,
+         "text":"patos a lutar esgrima"
+      },
+      {
+         "id":17081,
+         "text":"Top Trumps das princesas da Disney"
+      },
+      {
+         "id":17080,
+         "text":"batalha de rap entre gigantes"
+      },
+      {
+         "id":17079,
+         "text":"ratoeira humana"
+      },
+      {
+         "id":17078,
+         "text":"Bruxa pobre"
+      },
+      {
+         "id":17077,
+         "text":"um monstro feito de balões"
+      },
+      {
+         "id":17076,
+         "text":"O Facebook a lembrar-te do aniversário de toda a gente"
+      },
+      {
+         "id":17075,
+         "text":"maníaco das compras"
+      },
+      {
+         "id":17074,
+         "text":"o sofá dos Simpsons"
+      },
+      {
+         "id":17073,
+         "text":"tequila"
+      },
+      {
+         "id":17072,
+         "text":"Noz partida"
+      },
+      {
+         "id":17071,
+         "text":"pessoas de neve"
+      },
+      {
+         "id":17070,
+         "text":"Pizza de rato"
+      },
+      {
+         "id":17069,
+         "text":"Paparazzi"
+      },
+      {
+         "id":17068,
+         "text":"cocaína em formato líquido"
+      },
+      {
+         "id":17066,
+         "text":"montanha-russa de madeira"
+      },
+      {
+         "id":17065,
+         "text":"mensagem de: mãe"
+      },
+      {
+         "id":17064,
+         "text":"a fazer ioga numa sauna"
+      },
+      {
+         "id":17063,
+         "text":"robô a dançar a Macarena"
+      },
+      {
+         "id":17062,
+         "text":"Escuridão"
+      },
+      {
+         "id":17061,
+         "text":"parasita simpático"
+      },
+      {
+         "id":17060,
+         "text":"o Ljubomir a comer um Happy Meal"
+      },
+      {
+         "id":17059,
+         "text":"partida que correu muito mal"
+      },
+      {
+         "id":17058,
+         "text":"acho que é um queijo????"
+      },
+      {
+         "id":17057,
+         "text":"cobra com uma gravata-borboleta"
+      },
+      {
+         "id":17056,
+         "text":"Este gajo comeu a minha comida!"
+      },
+      {
+         "id":17055,
+         "text":"uma casa com duas janelas e sem porta"
+      },
+      {
+         "id":17054,
+         "text":"3 gajos com chapéu e um gajo sem chapéu"
+      },
+      {
+         "id":17053,
+         "text":"um gajo estranho"
+      },
+      {
+         "id":17052,
+         "text":"cara bonita"
+      },
+      {
+         "id":17051,
+         "text":"corrida de carros de choque"
+      },
+      {
+         "id":17050,
+         "text":"A interromper um casamento"
+      },
+      {
+         "id":17049,
+         "text":"Lanche da tarde"
+      },
+      {
+         "id":17048,
+         "text":"Alergia a gatos"
+      },
+      {
+         "id":17047,
+         "text":"um gajo que só quer um abraço"
+      },
+      {
+         "id":17046,
+         "text":"Pinóquio de metal"
+      },
+      {
+         "id":17045,
+         "text":"High five solitário"
+      },
+      {
+         "id":17044,
+         "text":"chefe de cozinha alienígena"
+      },
+      {
+         "id":17043,
+         "text":"desculpa-me"
+      },
+      {
+         "id":17042,
+         "text":"Princesa feia"
+      },
+      {
+         "id":17041,
+         "text":"restaurante só para crianças"
+      },
+      {
+         "id":17040,
+         "text":"Monstro a tirar uma selfie"
+      },
+      {
+         "id":17039,
+         "text":"Éééé... Está?!!!"
+      },
+      {
+         "id":17038,
+         "text":"Alguma coisa do governo"
+      },
+      {
+         "id":17037,
+         "text":"Palhaço de patins"
+      },
+      {
+         "id":17036,
+         "text":"miúdo a chorar de skate"
+      },
+      {
+         "id":17035,
+         "text":"Justiça"
+      },
+      {
+         "id":17034,
+         "text":"azeite virgem extra"
+      },
+      {
+         "id":17033,
+         "text":"CrossFit"
+      },
+      {
+         "id":17032,
+         "text":"roxo"
+      },
+      {
+         "id":17031,
+         "text":"anos 80"
+      },
+      {
+         "id":17030,
+         "text":"Ladrão muito fraquinho"
+      },
+      {
+         "id":17029,
+         "text":"onde está a minha bolacha?"
+      },
+      {
+         "id":17028,
+         "text":"visão perfeita"
+      },
+      {
+         "id":17027,
+         "text":"conversa muito desconfortável"
+      },
+      {
+         "id":17026,
+         "text":"aplicações"
+      },
+      {
+         "id":17025,
+         "text":"medo do vento"
+      },
+      {
+         "id":17024,
+         "text":"Telemóvel"
+      },
+      {
+         "id":17023,
+         "text":"maus pensamentos"
+      },
+      {
+         "id":17022,
+         "text":"toda a gente daqui"
+      },
+      {
+         "id":17021,
+         "text":"um emo muito feliz"
+      },
+      {
+         "id":17020,
+         "text":"aluno nem bom nem mau, mediano"
+      },
+      {
+         "id":17019,
+         "text":"carrinho de bebé do Mickey"
+      },
+      {
+         "id":17018,
+         "text":"Festival da Canção Júnior"
+      },
+      {
+         "id":17017,
+         "text":"desenho de um alentejano"
+      },
+      {
+         "id":17016,
+         "text":"Star Wars: O Despertar da Força"
+      },
+      {
+         "id":17015,
+         "text":"Mundial de Futebol"
+      },
+      {
+         "id":17014,
+         "text":":-D"
+      },
+      {
+         "id":17013,
+         "text":"cheiro horrível"
+      },
+      {
+         "id":17012,
+         "text":"os jogos do Jackbox"
+      },
+      {
+         "id":17011,
+         "text":"Concurso de soletração"
+      },
+      {
+         "id":17010,
+         "text":"Asterisco"
+      },
+      {
+         "id":17009,
+         "text":"Peão"
+      },
+      {
+         "id":17008,
+         "text":"a atirar pedras à água"
+      },
+      {
+         "id":17007,
+         "text":"Boa! Um livro!"
+      },
+      {
+         "id":17006,
+         "text":"casa de banho química muito chique"
+      },
+      {
+         "id":17005,
+         "text":"Casa muito desarrumada"
+      },
+      {
+         "id":17004,
+         "text":"O pior distrito de Portugal"
+      },
+      {
+         "id":17003,
+         "text":"Nascimento"
+      },
+      {
+         "id":17002,
+         "text":"uma aranha num berço"
+      },
+      {
+         "id":17001,
+         "text":"homem sem rosto"
+      },
+      {
+         "id":17000,
+         "text":"Móveis"
+      },
+      {
+         "id":16999,
+         "text":"castelo de cartas"
+      },
+      {
+         "id":16998,
+         "text":"Criança no arraial de Santos Populares"
+      },
+      {
+         "id":16997,
+         "text":"Bragança"
+      },
+      {
+         "id":16996,
+         "text":"um número considerável de enguias elétricas"
+      },
+      {
+         "id":16995,
+         "text":"Coiote feio"
+      },
+      {
+         "id":16994,
+         "text":"travesseiro do cãozinho"
+      },
+      {
+         "id":16993,
+         "text":"Uma prateleira com uns enfeites bonitos"
+      },
+      {
+         "id":16992,
+         "text":"Cavalo disfarçado"
+      },
+      {
+         "id":16991,
+         "text":"espiral bem torta"
+      },
+      {
+         "id":16990,
+         "text":"Barney, o dinossauro, a destruir uma cidade"
+      },
+      {
+         "id":16989,
+         "text":"comida enlatada"
+      },
+      {
+         "id":16988,
+         "text":"dragão castrado"
+      },
+      {
+         "id":16987,
+         "text":"Olha a onda"
+      },
+      {
+         "id":16986,
+         "text":"teste de História"
+      },
+      {
+         "id":16985,
+         "text":"cocó de pombo no vidro do carro"
+      },
+      {
+         "id":16984,
+         "text":"o segundo filme de O Senhor dos Anéis"
+      },
+      {
+         "id":16983,
+         "text":"Gato com luva de boxe"
+      },
+      {
+         "id":16982,
+         "text":"Aalkdjfaf"
+      },
+      {
+         "id":16981,
+         "text":"gato de Schrödinger mas é um cão"
+      },
+      {
+         "id":16980,
+         "text":"bebés a segurar bebés"
+      },
+      {
+         "id":16979,
+         "text":"Clube da luta"
+      },
+      {
+         "id":16978,
+         "text":"mordomo muito rico"
+      },
+      {
+         "id":16977,
+         "text":"pessoas porreiras"
+      },
+      {
+         "id":16976,
+         "text":"Conta-me como foi"
+      },
+      {
+         "id":16975,
+         "text":"Garfield morto"
+      },
+      {
+         "id":16974,
+         "text":"eu não gosto de ti"
+      },
+      {
+         "id":16973,
+         "text":"casamento de animais"
+      },
+      {
+         "id":16972,
+         "text":"disfunção erétil"
+      },
+      {
+         "id":16971,
+         "text":"Lombo"
+      },
+      {
+         "id":16970,
+         "text":"15 velas"
+      },
+      {
+         "id":16969,
+         "text":"Vanguarda"
+      },
+      {
+         "id":16968,
+         "text":"sutiã de treino"
+      },
+      {
+         "id":16967,
+         "text":"Rainha Santa Isabel"
+      },
+      {
+         "id":16966,
+         "text":"casa de banho toda estragada"
+      },
+      {
+         "id":16965,
+         "text":"festa das chaves"
+      },
+      {
+         "id":16964,
+         "text":"emojis realistas"
+      },
+      {
+         "id":16963,
+         "text":"Linux"
+      },
+      {
+         "id":16962,
+         "text":"Alcoolismo"
+      },
+      {
+         "id":16961,
+         "text":"2 ursos num comboio"
+      },
+      {
+         "id":16960,
+         "text":"Vómito"
+      },
+      {
+         "id":16959,
+         "text":"MUITAS vespas"
+      },
+      {
+         "id":16958,
+         "text":"bacon em lata"
+      },
+      {
+         "id":16957,
+         "text":"pouca comida para muito molho"
+      },
+      {
+         "id":16956,
+         "text":"rock pesado"
+      },
+      {
+         "id":16955,
+         "text":"Espectáculo do intervalo"
+      },
+      {
+         "id":16954,
+         "text":"Ciúmes"
+      },
+      {
+         "id":16953,
+         "text":"T-shirt de doce"
+      },
+      {
+         "id":16952,
+         "text":"Idade das Trevas"
+      },
+      {
+         "id":16951,
+         "text":"homem moderno"
+      },
+      {
+         "id":16950,
+         "text":"calções de ganga"
+      },
+      {
+         "id":16949,
+         "text":"coleção de caricas"
+      },
+      {
+         "id":16948,
+         "text":"perfume de tartaruga"
+      },
+      {
+         "id":16947,
+         "text":"pizza cão faca"
+      },
+      {
+         "id":16946,
+         "text":"Bom dia, morte!"
+      },
+      {
+         "id":16945,
+         "text":"Capanga"
+      },
+      {
+         "id":16944,
+         "text":"Ameba vermelha"
+      },
+      {
+         "id":16943,
+         "text":"Sharkboy"
+      },
+      {
+         "id":16942,
+         "text":"o cão daquele gajo do Corrida Maluca"
+      },
+      {
+         "id":16941,
+         "text":"Seguro de animais de estimação"
+      },
+      {
+         "id":16940,
+         "text":"nada"
+      },
+      {
+         "id":16939,
+         "text":"imposto"
+      },
+      {
+         "id":16938,
+         "text":"uma pilha de agrafadores"
+      },
+      {
+         "id":16937,
+         "text":"sapatilhas que andam na água"
+      },
+      {
+         "id":16936,
+         "text":"namoro online"
+      },
+      {
+         "id":16935,
+         "text":"Astronauta na banheira"
+      },
+      {
+         "id":16934,
+         "text":"dinossauro tímido"
+      },
+      {
+         "id":16933,
+         "text":"a tremer de frio"
+      },
+      {
+         "id":16932,
+         "text":"Voo com escala"
+      },
+      {
+         "id":16931,
+         "text":"mão suja de compota?"
+      },
+      {
+         "id":16930,
+         "text":"Amadora"
+      },
+      {
+         "id":16929,
+         "text":"programador"
+      },
+      {
+         "id":16928,
+         "text":"pessoa e macaco com as caras trocadas"
+      },
+      {
+         "id":16927,
+         "text":"o Sumol, o teu amiguinho"
+      },
+      {
+         "id":16926,
+         "text":"supermercado assombrado"
+      },
+      {
+         "id":16925,
+         "text":"salada deliciosa"
+      },
+      {
+         "id":16924,
+         "text":"a gruta ao lado da Batcaverna"
+      },
+      {
+         "id":16923,
+         "text":"gorjeta muito má"
+      },
+      {
+         "id":16922,
+         "text":"Viagem no tempo"
+      },
+      {
+         "id":16921,
+         "text":"nuvem muito fixe"
+      },
+      {
+         "id":16920,
+         "text":"a gaveta onde tu metes tudo"
+      },
+      {
+         "id":16919,
+         "text":"futebol de vampiros"
+      },
+      {
+         "id":16918,
+         "text":"arte muito bonita"
+      },
+      {
+         "id":16917,
+         "text":"estômago fora do corpo"
+      },
+      {
+         "id":16916,
+         "text":"sessão de cinema em casa"
+      },
+      {
+         "id":16915,
+         "text":"quarto do pânico"
+      },
+      {
+         "id":16914,
+         "text":"Mimosa"
+      },
+      {
+         "id":16913,
+         "text":"ex-lobisomem"
+      },
+      {
+         "id":16912,
+         "text":"Elfos"
+      },
+      {
+         "id":16911,
+         "text":"atum"
+      },
+      {
+         "id":16910,
+         "text":"versão feminina do Mário"
+      },
+      {
+         "id":16909,
+         "text":"dragão escondido"
+      },
+      {
+         "id":16908,
+         "text":"um autocarro cheio de freiras"
+      },
+      {
+         "id":16907,
+         "text":"cabra a surfar"
+      },
+      {
+         "id":16906,
+         "text":"aranha a atacar"
+      },
+      {
+         "id":16905,
+         "text":"comida muito picante"
+      },
+      {
+         "id":16904,
+         "text":"cuecas novas"
+      },
+      {
+         "id":16903,
+         "text":"Coco"
+      },
+      {
+         "id":16902,
+         "text":"1%"
+      },
+      {
+         "id":16901,
+         "text":"armário cheio de gravatas iguais"
+      },
+      {
+         "id":16900,
+         "text":"uns números aleatórios"
+      },
+      {
+         "id":16899,
+         "text":"leitor de DVD"
+      },
+      {
+         "id":16898,
+         "text":"o pior emoji que existe"
+      },
+      {
+         "id":16897,
+         "text":"fantasminha porreiro"
+      },
+      {
+         "id":16895,
+         "text":"Pudim"
+      },
+      {
+         "id":16894,
+         "text":"Mickey satânico"
+      },
+      {
+         "id":16893,
+         "text":"moedas de cartão"
+      },
+      {
+         "id":16892,
+         "text":"Hamster rosa"
+      },
+      {
+         "id":16891,
+         "text":"$$$"
+      },
+      {
+         "id":16890,
+         "text":"amor entre piratas"
+      },
+      {
+         "id":16889,
+         "text":"Carnaval na Suíça"
+      },
+      {
+         "id":16888,
+         "text":"blusa de veludo"
+      },
+      {
+         "id":16887,
+         "text":"hemorroidas"
+      },
+      {
+         "id":16886,
+         "text":"sande de 30 cm do Subway"
+      },
+      {
+         "id":16885,
+         "text":"crianças a lutar sumo"
+      },
+      {
+         "id":16884,
+         "text":"um polícia médico"
+      },
+      {
+         "id":16883,
+         "text":"Cowboys a conversar"
+      },
+      {
+         "id":16882,
+         "text":"o empregado de mesa é um robô"
+      },
+      {
+         "id":16881,
+         "text":"roupa de ninja"
+      },
+      {
+         "id":16880,
+         "text":"segurança de centro comercial"
+      },
+      {
+         "id":16879,
+         "text":"pensamentos positivos"
+      },
+      {
+         "id":16878,
+         "text":"Breakdance"
+      },
+      {
+         "id":16877,
+         "text":"Neymar"
+      },
+      {
+         "id":16876,
+         "text":"batalha de rap"
+      },
+      {
+         "id":16875,
+         "text":"autorretrato"
+      },
+      {
+         "id":16874,
+         "text":"cérebro numa caixa"
+      },
+      {
+         "id":16873,
+         "text":"girafa sem cabeça"
+      },
+      {
+         "id":16872,
+         "text":"sapatos mágicos"
+      },
+      {
+         "id":16871,
+         "text":"Identidade secreta"
+      },
+      {
+         "id":16870,
+         "text":"calças de banana"
+      },
+      {
+         "id":16869,
+         "text":"merda, é segunda-feira"
+      },
+      {
+         "id":16868,
+         "text":"Pac-Man feito de pizza"
+      },
+      {
+         "id":16867,
+         "text":"clube do livro"
+      },
+      {
+         "id":16866,
+         "text":"Compinchas"
+      },
+      {
+         "id":16865,
+         "text":"Ciência"
+      },
+      {
+         "id":16864,
+         "text":"solo de teclado"
+      },
+      {
+         "id":16863,
+         "text":"sapo idoso"
+      },
+      {
+         "id":16862,
+         "text":"pequeno-almoço"
+      },
+      {
+         "id":16861,
+         "text":"Maroon 5"
+      },
+      {
+         "id":16860,
+         "text":"escova de dentes muito estranha"
+      },
+      {
+         "id":16859,
+         "text":"gosma com perninhas"
+      },
+      {
+         "id":16858,
+         "text":"calças camufladas"
+      },
+      {
+         "id":16857,
+         "text":"vaca a dar um coice"
+      },
+      {
+         "id":16856,
+         "text":"Pilates"
+      },
+      {
+         "id":16855,
+         "text":"casa de banho de rico"
+      },
+      {
+         "id":16854,
+         "text":"pónei verde"
+      },
+      {
+         "id":16853,
+         "text":"monge a dormir"
+      },
+      {
+         "id":16852,
+         "text":"um sonho sobre um sonho"
+      },
+      {
+         "id":16851,
+         "text":"não é um quadrado"
+      },
+      {
+         "id":16850,
+         "text":"Fígado"
+      },
+      {
+         "id":16849,
+         "text":"perfil de mãe no Facebook"
+      },
+      {
+         "id":16848,
+         "text":"AAAAAAAA!!!"
+      },
+      {
+         "id":16847,
+         "text":"nariz empinado"
+      },
+      {
+         "id":16846,
+         "text":"Claustrofobia"
+      },
+      {
+         "id":16845,
+         "text":"relógio muito pequeno"
+      },
+      {
+         "id":16844,
+         "text":"carro invisível"
+      },
+      {
+         "id":16843,
+         "text":"morte"
+      },
+      {
+         "id":16842,
+         "text":"pintainho"
+      },
+      {
+         "id":16841,
+         "text":"Primos"
+      },
+      {
+         "id":16840,
+         "text":"pata de camelo"
+      },
+      {
+         "id":16839,
+         "text":"salsicha furiosa"
+      },
+      {
+         "id":16838,
+         "text":"cinco linhas"
+      },
+      {
+         "id":16837,
+         "text":"peito cabeludo"
+      },
+      {
+         "id":16836,
+         "text":"eu no futuro"
+      },
+      {
+         "id":16835,
+         "text":"Sei lá"
+      },
+      {
+         "id":16834,
+         "text":"um melão meio estranho"
+      },
+      {
+         "id":16833,
+         "text":"ceia de Natal"
+      },
+      {
+         "id":16832,
+         "text":"peixe zangado"
+      },
+      {
+         "id":16831,
+         "text":"manifestação da pizza"
+      },
+      {
+         "id":16830,
+         "text":"Enterrado vivo"
+      },
+      {
+         "id":16829,
+         "text":"Twitter"
+      },
+      {
+         "id":16828,
+         "text":"Tubarão de cartola"
+      },
+      {
+         "id":16827,
+         "text":"Coimbra"
+      },
+      {
+         "id":16826,
+         "text":"Belo cabelo"
+      },
+      {
+         "id":16825,
+         "text":"primeiro encontro"
+      },
+      {
+         "id":16824,
+         "text":"Neptuno"
+      },
+      {
+         "id":16823,
+         "text":"casa do diabo"
+      },
+      {
+         "id":16822,
+         "text":"fungo"
+      },
+      {
+         "id":16821,
+         "text":"a correr sem calças"
+      },
+      {
+         "id":16820,
+         "text":"Diabetes"
+      },
+      {
+         "id":16819,
+         "text":"escola de porcos-espinhos"
+      },
+      {
+         "id":16818,
+         "text":"cirurgia plástica"
+      },
+      {
+         "id":16817,
+         "text":"uma luta injusta"
+      },
+      {
+         "id":16816,
+         "text":"sangue"
+      },
+      {
+         "id":16815,
+         "text":"Coisas"
+      },
+      {
+         "id":16814,
+         "text":"Bigode mesmo fixe"
+      },
+      {
+         "id":16813,
+         "text":"luta entre mímicos"
+      },
+      {
+         "id":16812,
+         "text":"Festa de finalistas"
+      },
+      {
+         "id":16811,
+         "text":"gajo a cuspir fogo"
+      },
+      {
+         "id":16810,
+         "text":"Divergente"
+      },
+      {
+         "id":16809,
+         "text":"cara feliz e triste ao mesmo tempo"
+      },
+      {
+         "id":16808,
+         "text":"cãozarrão porreiro"
+      },
+      {
+         "id":16807,
+         "text":"homem francês"
+      },
+      {
+         "id":16806,
+         "text":"Poeta"
+      },
+      {
+         "id":16805,
+         "text":"lontra com braços e pernas humanos"
+      },
+      {
+         "id":16804,
+         "text":"segundo ano do secundário"
+      },
+      {
+         "id":16803,
+         "text":"Keanu Reeves"
+      },
+      {
+         "id":16802,
+         "text":"alguns dos Beatles"
+      },
+      {
+         "id":16801,
+         "text":"aluguer"
+      },
+      {
+         "id":16800,
+         "text":"MasterChef"
+      },
+      {
+         "id":16799,
+         "text":"aquela série dos dragões"
+      },
+      {
+         "id":16798,
+         "text":"Tarado"
+      },
+      {
+         "id":16797,
+         "text":"Festa mesmo fixe"
+      },
+      {
+         "id":16796,
+         "text":"bebé de Ferrari"
+      },
+      {
+         "id":16795,
+         "text":"uma confusão"
+      },
+      {
+         "id":16794,
+         "text":"Estás aqui!"
+      },
+      {
+         "id":16793,
+         "text":"Puberdade"
+      },
+      {
+         "id":16792,
+         "text":"decifrador de códigos"
+      },
+      {
+         "id":16791,
+         "text":"Hitler sem o bigode"
+      },
+      {
+         "id":16790,
+         "text":"uma fantasma"
+      },
+      {
+         "id":16789,
+         "text":"ano bissexto"
+      },
+      {
+         "id":16788,
+         "text":"restaurante chique a servir comida estragada"
+      },
+      {
+         "id":16787,
+         "text":"Deolinda"
+      },
+      {
+         "id":16786,
+         "text":"bifes"
+      },
+      {
+         "id":16785,
+         "text":"discoteca com uns velhotes"
+      },
+      {
+         "id":16784,
+         "text":"prisão perpétua"
+      },
+      {
+         "id":16783,
+         "text":"pão quentinho"
+      },
+      {
+         "id":16782,
+         "text":"a perfeita mistura entre um humano e uma máquina de lavar"
+      },
+      {
+         "id":16781,
+         "text":"gif"
+      },
+      {
+         "id":16780,
+         "text":"rasto de merda"
+      },
+      {
+         "id":16779,
+         "text":"tu és terrível"
+      },
+      {
+         "id":16778,
+         "text":"o pior Natal da história"
+      },
+      {
+         "id":16777,
+         "text":"tiranossauros a conviver com humanos"
+      },
+      {
+         "id":16776,
+         "text":"o gajo que limpa a chaminé"
+      },
+      {
+         "id":16775,
+         "text":"cara com uma seta a apontar para o nariz"
+      }
+   ]
+}

@@ -1,5 +1,7 @@
 # Jackbox Party Pack - Tradução português - pt_br
 
+> Tradução em **português europeu (pt-PT, Portugal)**: consulte a pasta [`pt-pt`](pt-pt/README.md).
+
 O objetivo inicial do projeto não é traduzir todo jogo, estamos começando pelos modulos que considero principais e essenciais.  
 
 Alguns arquivos menores e arquivos de som não foram adicionados, caso necessario estarei adicionando    
